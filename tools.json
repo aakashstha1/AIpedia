@@ -1,0 +1,622 @@
+[
+  {
+    "name": "Adobe Firefly",
+    "category": "Image Generation",
+    "desc": "AI image generation integrated into Adobe Creative Cloud ecosystem.",
+    "url": "https://firefly.adobe.com",
+    "logo": "https://www.adobe.com/favicon.ico",
+    "color": "#ff4f00",
+    "catColor": "rgba(255,79,0,0.15)",
+    "catText": "#ff8c66"
+  },
+  {
+    "name": "Alchemy",
+    "category": "Image Generation",
+    "desc": "Powerful AI art generator for creative professionals and game developers.",
+    "url": "https://alchemyapi.io",
+    "logo": "https://www.alchemyapi.io/favicon.ico",
+    "color": "#8b5cf6",
+    "catColor": "rgba(139,92,246,0.15)",
+    "catText": "#a78bfa"
+  },
+  {
+    "name": "Anthropic Claude",
+    "category": "LLM / Chat",
+    "desc": "State-of-the-art AI assistant by Anthropic, known for safety and helpfulness.",
+    "url": "https://claude.ai",
+    "logo": "https://claude.ai/favicon.ico",
+    "color": "#f472b6",
+    "catColor": "rgba(244,114,182,0.15)",
+    "catText": "#f9a8d4"
+  },
+  {
+    "name": "Arc Browser AI",
+    "category": "Productivity",
+    "desc": "AI-powered browser features built into Arc by The Browser Company.",
+    "url": "https://arc.net",
+    "logo": "https://arc.net/favicon.ico",
+    "color": "#06b6d4",
+    "catColor": "rgba(6,182,212,0.15)",
+    "catText": "#67e8f9"
+  },
+  {
+    "name": "AssemblyAI",
+    "category": "Speech & Audio",
+    "desc": "AI-powered speech recognition and audio intelligence API.",
+    "url": "https://assemblyai.com",
+    "logo": "https://www.assemblyai.com/favicon.ico",
+    "color": "#10b981",
+    "catColor": "rgba(16,185,129,0.15)",
+    "catText": "#6ee7b7"
+  },
+  {
+    "name": "Beautiful.ai",
+    "category": "Presentations",
+    "desc": "AI presentation maker that designs slides automatically.",
+    "url": "https://beautiful.ai",
+    "logo": "https://www.beautiful.ai/favicon.ico",
+    "color": "#f59e0b",
+    "catColor": "rgba(245,158,11,0.15)",
+    "catText": "#fcd34d"
+  },
+  {
+    "name": "Browse AI",
+    "category": "Data & Research",
+    "desc": "Train AI robots to extract and monitor data from any website.",
+    "url": "https://browse.ai",
+    "logo": "https://browse.ai/favicon.ico",
+    "color": "#3b82f6",
+    "catColor": "rgba(59,130,246,0.15)",
+    "catText": "#93c5fd"
+  },
+  {
+    "name": "Character.AI",
+    "category": "LLM / Chat",
+    "desc": "Create and chat with AI characters, celebrities, and custom personas.",
+    "url": "https://character.ai",
+    "logo": "https://character.ai/favicon.ico",
+    "color": "#8b5cf6",
+    "catColor": "rgba(139,92,246,0.15)",
+    "catText": "#a78bfa"
+  },
+  {
+    "name": "ChatGPT",
+    "category": "LLM / Chat",
+    "desc": "OpenAI's flagship conversational AI model powering millions of use cases.",
+    "url": "https://chat.openai.com",
+    "logo": "https://chat.openai.com/favicon.ico",
+    "color": "#10b981",
+    "catColor": "rgba(16,185,129,0.15)",
+    "catText": "#6ee7b7"
+  },
+  {
+    "name": "Civitai",
+    "category": "Image Generation",
+    "desc": "Community platform for sharing and discovering AI art models.",
+    "url": "https://civitai.com",
+    "logo": "https://civitai.com/favicon.ico",
+    "color": "#ec4899",
+    "catColor": "rgba(236,72,153,0.15)",
+    "catText": "#f9a8d4"
+  },
+  {
+    "name": "Claude Code",
+    "category": "Coding",
+    "desc": "Agentic coding tool by Anthropic for software development in the terminal.",
+    "url": "https://claude.ai/code",
+    "logo": "https://claude.ai/favicon.ico",
+    "color": "#6ee7b7",
+    "catColor": "rgba(110,231,183,0.15)",
+    "catText": "#a7f3d0"
+  },
+  {
+    "name": "Cohere",
+    "category": "LLM / API",
+    "desc": "Enterprise AI platform with powerful language models and embeddings.",
+    "url": "https://cohere.com",
+    "logo": "https://cohere.com/favicon.ico",
+    "color": "#6366f1",
+    "catColor": "rgba(99,102,241,0.15)",
+    "catText": "#a5b4fc"
+  },
+  {
+    "name": "Copilot (GitHub)",
+    "category": "Coding",
+    "desc": "AI pair programmer by GitHub powered by OpenAI, autocompletes code.",
+    "url": "https://github.com/features/copilot",
+    "logo": "https://github.com/favicon.ico",
+    "color": "#1d4ed8",
+    "catColor": "rgba(29,78,216,0.15)",
+    "catText": "#93c5fd"
+  },
+  {
+    "name": "Copilot (Microsoft)",
+    "category": "Productivity",
+    "desc": "Microsoft's AI assistant integrated into Windows, Office, and Bing.",
+    "url": "https://copilot.microsoft.com",
+    "logo": "https://copilot.microsoft.com/favicon.ico",
+    "color": "#0078d4",
+    "catColor": "rgba(0,120,212,0.15)",
+    "catText": "#60a5fa"
+  },
+  {
+    "name": "Cursor",
+    "category": "Coding",
+    "desc": "AI-powered code editor built on VS Code with deep LLM integration.",
+    "url": "https://cursor.sh",
+    "logo": "https://cursor.sh/favicon.ico",
+    "color": "#a855f7",
+    "catColor": "rgba(168,85,247,0.15)",
+    "catText": "#d8b4fe"
+  },
+  {
+    "name": "D-ID",
+    "category": "Video & Avatar",
+    "desc": "Create AI-powered talking avatars and digital humans from images.",
+    "url": "https://d-id.com",
+    "logo": "https://d-id.com/favicon.ico",
+    "color": "#f43f5e",
+    "catColor": "rgba(244,63,94,0.15)",
+    "catText": "#fda4af"
+  },
+  {
+    "name": "DALL·E 3",
+    "category": "Image Generation",
+    "desc": "OpenAI's text-to-image model capable of photorealistic and artistic images.",
+    "url": "https://openai.com/dall-e-3",
+    "logo": "https://openai.com/favicon.ico",
+    "color": "#10b981",
+    "catColor": "rgba(16,185,129,0.15)",
+    "catText": "#6ee7b7"
+  },
+  {
+    "name": "DeepL",
+    "category": "Translation",
+    "desc": "Neural machine translation with superior accuracy across 30+ languages.",
+    "url": "https://deepl.com",
+    "logo": "https://www.deepl.com/favicon.ico",
+    "color": "#0d9488",
+    "catColor": "rgba(13,148,136,0.15)",
+    "catText": "#5eead4"
+  },
+  {
+    "name": "Descript",
+    "category": "Audio & Video",
+    "desc": "AI video and podcast editor — edit media like a text document.",
+    "url": "https://descript.com",
+    "logo": "https://www.descript.com/favicon.ico",
+    "color": "#7c3aed",
+    "catColor": "rgba(124,58,237,0.15)",
+    "catText": "#c4b5fd"
+  },
+  {
+    "name": "ElevenLabs",
+    "category": "Voice & Audio",
+    "desc": "Ultra-realistic AI voice generation and voice cloning in 30+ languages.",
+    "url": "https://elevenlabs.io",
+    "logo": "https://elevenlabs.io/favicon.ico",
+    "color": "#f97316",
+    "catColor": "rgba(249,115,22,0.15)",
+    "catText": "#fdba74"
+  },
+  {
+    "name": "Ernie Bot",
+    "category": "LLM / Chat",
+    "desc": "Baidu's large language model and AI chatbot for Chinese-language tasks.",
+    "url": "https://yiyan.baidu.com",
+    "logo": "https://www.baidu.com/favicon.ico",
+    "color": "#dc2626",
+    "catColor": "rgba(220,38,38,0.15)",
+    "catText": "#fca5a5"
+  },
+  {
+    "name": "Figma AI",
+    "category": "Design",
+    "desc": "AI-powered design features built directly into Figma's collaborative workspace.",
+    "url": "https://figma.com",
+    "logo": "https://static.figma.com/app/icon/1/favicon.ico",
+    "color": "#ef4444",
+    "catColor": "rgba(239,68,68,0.15)",
+    "catText": "#fca5a5"
+  },
+  {
+    "name": "Framer AI",
+    "category": "Design / Web",
+    "desc": "AI website builder that generates full sites from a text prompt.",
+    "url": "https://framer.com",
+    "logo": "https://framer.com/favicon.ico",
+    "color": "#6366f1",
+    "catColor": "rgba(99,102,241,0.15)",
+    "catText": "#a5b4fc"
+  },
+  {
+    "name": "Gamma",
+    "category": "Presentations",
+    "desc": "AI presentation and document creator with beautiful templates.",
+    "url": "https://gamma.app",
+    "logo": "https://gamma.app/favicon.ico",
+    "color": "#8b5cf6",
+    "catColor": "rgba(139,92,246,0.15)",
+    "catText": "#a78bfa"
+  },
+  {
+    "name": "Gemini",
+    "category": "LLM / Chat",
+    "desc": "Google's multimodal AI model integrating text, image, audio, and video.",
+    "url": "https://gemini.google.com",
+    "logo": "https://www.gstatic.com/lamda/images/gemini_favicon_f069958c85030456e93de685481c559f160ea06.svg",
+    "color": "#4285f4",
+    "catColor": "rgba(66,133,244,0.15)",
+    "catText": "#93c5fd"
+  },
+  {
+    "name": "Grok",
+    "category": "LLM / Chat",
+    "desc": "xAI's AI assistant with real-time X (Twitter) data access.",
+    "url": "https://x.ai/grok",
+    "logo": "https://x.ai/favicon.ico",
+    "color": "#1d9bf0",
+    "catColor": "rgba(29,155,240,0.15)",
+    "catText": "#7dd3fc"
+  },
+  {
+    "name": "Heygen",
+    "category": "Video & Avatar",
+    "desc": "AI video generator with talking avatars and voice cloning.",
+    "url": "https://heygen.com",
+    "logo": "https://heygen.com/favicon.ico",
+    "color": "#f59e0b",
+    "catColor": "rgba(245,158,11,0.15)",
+    "catText": "#fcd34d"
+  },
+  {
+    "name": "Hugging Face",
+    "category": "AI Platform",
+    "desc": "Open-source ML model hub with datasets, spaces, and the Transformers library.",
+    "url": "https://huggingface.co",
+    "logo": "https://huggingface.co/favicon.ico",
+    "color": "#f59e0b",
+    "catColor": "rgba(245,158,11,0.15)",
+    "catText": "#fcd34d"
+  },
+  {
+    "name": "Ideogram",
+    "category": "Image Generation",
+    "desc": "AI image generator with exceptional text rendering in images.",
+    "url": "https://ideogram.ai",
+    "logo": "https://ideogram.ai/favicon.ico",
+    "color": "#7c3aed",
+    "catColor": "rgba(124,58,237,0.15)",
+    "catText": "#c4b5fd"
+  },
+  {
+    "name": "Inflection Pi",
+    "category": "LLM / Chat",
+    "desc": "Personal AI from Inflection AI, focused on empathy and conversation.",
+    "url": "https://pi.ai",
+    "logo": "https://pi.ai/favicon.ico",
+    "color": "#0ea5e9",
+    "catColor": "rgba(14,165,233,0.15)",
+    "catText": "#7dd3fc"
+  },
+  {
+    "name": "Jasper AI",
+    "category": "Writing",
+    "desc": "AI content platform for marketing teams — blogs, ads, social posts.",
+    "url": "https://jasper.ai",
+    "logo": "https://www.jasper.ai/favicon.ico",
+    "color": "#f97316",
+    "catColor": "rgba(249,115,22,0.15)",
+    "catText": "#fdba74"
+  },
+  {
+    "name": "Kaiber",
+    "category": "Video Generation",
+    "desc": "AI-powered video generation from images and audio for creators.",
+    "url": "https://kaiber.ai",
+    "logo": "https://kaiber.ai/favicon.ico",
+    "color": "#ec4899",
+    "catColor": "rgba(236,72,153,0.15)",
+    "catText": "#f9a8d4"
+  },
+  {
+    "name": "Krea AI",
+    "category": "Image Generation",
+    "desc": "Real-time AI image generation with live canvas and enhancement tools.",
+    "url": "https://krea.ai",
+    "logo": "https://www.krea.ai/favicon.ico",
+    "color": "#8b5cf6",
+    "catColor": "rgba(139,92,246,0.15)",
+    "catText": "#a78bfa"
+  },
+  {
+    "name": "Leonardo AI",
+    "category": "Image Generation",
+    "desc": "AI image generation platform for game assets, concept art, and illustration.",
+    "url": "https://leonardo.ai",
+    "logo": "https://leonardo.ai/favicon.ico",
+    "color": "#f59e0b",
+    "catColor": "rgba(245,158,11,0.15)",
+    "catText": "#fcd34d"
+  },
+  {
+    "name": "Luma AI",
+    "category": "3D & Video",
+    "desc": "AI-powered 3D capture, NeRF generation, and video generation.",
+    "url": "https://lumalabs.ai",
+    "logo": "https://lumalabs.ai/favicon.ico",
+    "color": "#06b6d4",
+    "catColor": "rgba(6,182,212,0.15)",
+    "catText": "#67e8f9"
+  },
+  {
+    "name": "Midjourney",
+    "category": "Image Generation",
+    "desc": "Leading AI image generation tool known for stunning artistic quality.",
+    "url": "https://midjourney.com",
+    "logo": "https://www.midjourney.com/favicon.ico",
+    "color": "#818cf8",
+    "catColor": "rgba(129,140,248,0.15)",
+    "catText": "#a5b4fc"
+  },
+  {
+    "name": "Microsoft Designer",
+    "category": "Design",
+    "desc": "AI-powered graphic design tool integrated with Microsoft 365.",
+    "url": "https://designer.microsoft.com",
+    "logo": "https://designer.microsoft.com/favicon.ico",
+    "color": "#0078d4",
+    "catColor": "rgba(0,120,212,0.15)",
+    "catText": "#60a5fa"
+  },
+  {
+    "name": "Mistral AI",
+    "category": "LLM / API",
+    "desc": "European AI startup offering efficient open-weight language models.",
+    "url": "https://mistral.ai",
+    "logo": "https://mistral.ai/favicon.ico",
+    "color": "#f59e0b",
+    "catColor": "rgba(245,158,11,0.15)",
+    "catText": "#fcd34d"
+  },
+  {
+    "name": "Motion AI",
+    "category": "Productivity",
+    "desc": "AI-powered calendar and task manager that auto-schedules your day.",
+    "url": "https://usemotion.com",
+    "logo": "https://www.usemotion.com/favicon.ico",
+    "color": "#6366f1",
+    "catColor": "rgba(99,102,241,0.15)",
+    "catText": "#a5b4fc"
+  },
+  {
+    "name": "Notion AI",
+    "category": "Productivity / Writing",
+    "desc": "AI writing and summarization features built into Notion workspace.",
+    "url": "https://notion.so/product/ai",
+    "logo": "https://www.notion.so/front-static/favicon.ico",
+    "color": "#94a3b8",
+    "catColor": "rgba(255,255,255,0.08)",
+    "catText": "#94a3b8"
+  },
+  {
+    "name": "OpenAI API",
+    "category": "LLM / API",
+    "desc": "Developer API for GPT-4, DALL·E, Whisper, Embeddings, and more.",
+    "url": "https://openai.com/api",
+    "logo": "https://openai.com/favicon.ico",
+    "color": "#10b981",
+    "catColor": "rgba(16,185,129,0.15)",
+    "catText": "#6ee7b7"
+  },
+  {
+    "name": "Otter.ai",
+    "category": "Productivity",
+    "desc": "AI meeting assistant that records, transcribes, and summarizes calls.",
+    "url": "https://otter.ai",
+    "logo": "https://otter.ai/favicon.ico",
+    "color": "#3b82f6",
+    "catColor": "rgba(59,130,246,0.15)",
+    "catText": "#93c5fd"
+  },
+  {
+    "name": "Perplexity AI",
+    "category": "Search & Research",
+    "desc": "AI search engine with real-time web browsing and cited answers.",
+    "url": "https://perplexity.ai",
+    "logo": "https://www.perplexity.ai/favicon.ico",
+    "color": "#06b6d4",
+    "catColor": "rgba(6,182,212,0.15)",
+    "catText": "#67e8f9"
+  },
+  {
+    "name": "PhotoRoom",
+    "category": "Image Editing",
+    "desc": "AI background removal and product photo studio for e-commerce.",
+    "url": "https://photoroom.com",
+    "logo": "https://www.photoroom.com/favicon.ico",
+    "color": "#8b5cf6",
+    "catColor": "rgba(139,92,246,0.15)",
+    "catText": "#a78bfa"
+  },
+  {
+    "name": "Pika Labs",
+    "category": "Video Generation",
+    "desc": "AI video generation platform turning ideas and images into motion.",
+    "url": "https://pika.art",
+    "logo": "https://pika.art/favicon.ico",
+    "color": "#ec4899",
+    "catColor": "rgba(236,72,153,0.15)",
+    "catText": "#f9a8d4"
+  },
+  {
+    "name": "Play.ht",
+    "category": "Voice & Audio",
+    "desc": "AI voice generator for podcasts, audiobooks, and voice-overs.",
+    "url": "https://play.ht",
+    "logo": "https://play.ht/favicon.ico",
+    "color": "#f97316",
+    "catColor": "rgba(249,115,22,0.15)",
+    "catText": "#fdba74"
+  },
+  {
+    "name": "Replicate",
+    "category": "AI Platform",
+    "desc": "Run open-source ML models in the cloud via simple API calls.",
+    "url": "https://replicate.com",
+    "logo": "https://replicate.com/favicon.ico",
+    "color": "#7c3aed",
+    "catColor": "rgba(124,58,237,0.15)",
+    "catText": "#c4b5fd"
+  },
+  {
+    "name": "Runway ML",
+    "category": "Video Generation",
+    "desc": "AI-powered creative suite for video generation, editing, and visual effects.",
+    "url": "https://runwayml.com",
+    "logo": "https://runwayml.com/favicon.ico",
+    "color": "#f43f5e",
+    "catColor": "rgba(244,63,94,0.15)",
+    "catText": "#fda4af"
+  },
+  {
+    "name": "Stable Diffusion",
+    "category": "Image Generation",
+    "desc": "Open-source text-to-image model you can run locally or via API.",
+    "url": "https://stability.ai",
+    "logo": "https://stability.ai/favicon.ico",
+    "color": "#818cf8",
+    "catColor": "rgba(129,140,248,0.15)",
+    "catText": "#a5b4fc"
+  },
+  {
+    "name": "Suno AI",
+    "category": "Music Generation",
+    "desc": "AI music generator that creates full songs with lyrics from prompts.",
+    "url": "https://suno.ai",
+    "logo": "https://suno.ai/favicon.ico",
+    "color": "#10b981",
+    "catColor": "rgba(16,185,129,0.15)",
+    "catText": "#6ee7b7"
+  },
+  {
+    "name": "Synthesia",
+    "category": "Video & Avatar",
+    "desc": "Create professional AI videos with avatars — no camera needed.",
+    "url": "https://synthesia.io",
+    "logo": "https://www.synthesia.io/favicon.ico",
+    "color": "#6366f1",
+    "catColor": "rgba(99,102,241,0.15)",
+    "catText": "#a5b4fc"
+  },
+  {
+    "name": "Together AI",
+    "category": "LLM / API",
+    "desc": "Cloud platform to run and fine-tune open-source AI models at scale.",
+    "url": "https://together.ai",
+    "logo": "https://www.together.ai/favicon.ico",
+    "color": "#06b6d4",
+    "catColor": "rgba(6,182,212,0.15)",
+    "catText": "#67e8f9"
+  },
+  {
+    "name": "Tome",
+    "category": "Presentations",
+    "desc": "AI-native storytelling and presentation tool for modern narratives.",
+    "url": "https://tome.app",
+    "logo": "https://tome.app/favicon.ico",
+    "color": "#f59e0b",
+    "catColor": "rgba(245,158,11,0.15)",
+    "catText": "#fcd34d"
+  },
+  {
+    "name": "Udio",
+    "category": "Music Generation",
+    "desc": "AI music creation platform for generating royalty-free tracks.",
+    "url": "https://udio.com",
+    "logo": "https://www.udio.com/favicon.ico",
+    "color": "#8b5cf6",
+    "catColor": "rgba(139,92,246,0.15)",
+    "catText": "#a78bfa"
+  },
+  {
+    "name": "V0 by Vercel",
+    "category": "Coding / Design",
+    "desc": "AI UI generator that creates React components from text prompts.",
+    "url": "https://v0.dev",
+    "logo": "https://v0.dev/favicon.ico",
+    "color": "#94a3b8",
+    "catColor": "rgba(255,255,255,0.08)",
+    "catText": "#94a3b8"
+  },
+  {
+    "name": "Veed.io",
+    "category": "Video Editing",
+    "desc": "Online video editor with AI captions, avatars, and translation.",
+    "url": "https://veed.io",
+    "logo": "https://www.veed.io/favicon.ico",
+    "color": "#ec4899",
+    "catColor": "rgba(236,72,153,0.15)",
+    "catText": "#f9a8d4"
+  },
+  {
+    "name": "Whisper",
+    "category": "Speech & Audio",
+    "desc": "OpenAI's open-source speech recognition model with near-human accuracy.",
+    "url": "https://openai.com/research/whisper",
+    "logo": "https://openai.com/favicon.ico",
+    "color": "#10b981",
+    "catColor": "rgba(16,185,129,0.15)",
+    "catText": "#6ee7b7"
+  },
+  {
+    "name": "Writer AI",
+    "category": "Writing",
+    "desc": "Enterprise AI writing platform for teams with brand voice controls.",
+    "url": "https://writer.com",
+    "logo": "https://writer.com/favicon.ico",
+    "color": "#7c3aed",
+    "catColor": "rgba(124,58,237,0.15)",
+    "catText": "#c4b5fd"
+  },
+  {
+    "name": "xAI API",
+    "category": "LLM / API",
+    "desc": "Developer API for Grok models — Elon Musk's AI company.",
+    "url": "https://x.ai/api",
+    "logo": "https://x.ai/favicon.ico",
+    "color": "#1d9bf0",
+    "catColor": "rgba(29,155,240,0.15)",
+    "catText": "#7dd3fc"
+  },
+  {
+    "name": "You.com",
+    "category": "Search & Research",
+    "desc": "AI search engine with customizable sources and chat interface.",
+    "url": "https://you.com",
+    "logo": "https://you.com/favicon.ico",
+    "color": "#f97316",
+    "catColor": "rgba(249,115,22,0.15)",
+    "catText": "#fdba74"
+  },
+  {
+    "name": "Zapier AI",
+    "category": "Automation",
+    "desc": "AI-powered workflow automation connecting 6,000+ apps and services.",
+    "url": "https://zapier.com/ai",
+    "logo": "https://zapier.com/favicon.ico",
+    "color": "#f97316",
+    "catColor": "rgba(249,115,22,0.15)",
+    "catText": "#fdba74"
+  },
+  {
+    "name": "Zebracat",
+    "category": "Video Generation",
+    "desc": "Turn blog posts and scripts into engaging short videos with AI.",
+    "url": "https://zebracat.ai",
+    "logo": "https://zebracat.ai/favicon.ico",
+    "color": "#94a3b8",
+    "catColor": "rgba(255,255,255,0.08)",
+    "catText": "#94a3b8"
+  }
+]
