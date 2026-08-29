@@ -20,6 +20,16 @@
     "catText": "#a78bfa"
   },
   {
+    "name": "Agent QA",
+    "category": "Software Testing",
+    "desc": "Source-available agent for natural-language web and mobile regression testing with persistent execution memory and UI adaptation.",
+    "url": "https://github.com/vostride/agent-qa",
+    "logo": "https://github.com/favicon.ico",
+    "color": "#06b6d4",
+    "catColor": "rgba(6,182,212,0.15)",
+    "catText": "#67e8f9"
+  },
+  {
     "name": "Anthropic Claude",
     "category": "LLM / Chat",
     "desc": "State-of-the-art AI assistant by Anthropic, known for safety and helpfulness.",
